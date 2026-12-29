@@ -4,3 +4,5 @@ pypdf
 python-docx
 gTTS
 Pillow
+duckduckgo-search
+
