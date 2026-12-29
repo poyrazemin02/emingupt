@@ -186,4 +186,4 @@ with tab_video:
 
 # 5. Alt Bilgi (Footer)
 st.divider()
-st.markdown("<center><small>© 2026 EminGpt - Emin olabileceğiniz yerli ve milli yapay zeka</small></center>", unsafe_allow_html=True)
+st.markdown("<center><small>© 2026 EminGpt - Emin
